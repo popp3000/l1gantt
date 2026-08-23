@@ -1,4 +1,4 @@
-# Simple Excel Gantt Chart Template (Level 1)
+# Simple Excel Gantt Chart Template (Level 2)
 Clean, lightweight and ready-to-use Gantt chart template in Excel for your project management needs. If you are looking for a quick visual timeline without bloated software.
 
 ## Key Features

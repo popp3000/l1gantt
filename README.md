@@ -27,9 +27,23 @@ A clean, lightweight and ready-to-use Gantt chart template in Excel for your pro
 
 tba: Explanation of structure and used formulas. 
 
-### Info Sheet
+### Sheet: Info 
 Input project name and number. Hints.
 Tooltips: …
+
+### Sheet: Gantt
+#### Column F
+This is where the calculation is located. For example cell F11: 
+
+```excel
+=WENN(D11="";"";WENN(D11="SS";F10;DATUM(JAHR(G10);MONAT(G10)+1+E11;1)))
+```
+
+The formula calculates the start date of a task based on its dependency and start lag.
+
+- If no dependency is specified, the cell remains empty.
+- If the dependency is SS (Start-to-Start), the task starts at the same date as the predecessor.
+- Otherwise, the task starts on the first day of the month after the predecessor's finish, adjusted by the specified lag in months.
 
 Work packages: Name Work packages
 Duration: Duration in months

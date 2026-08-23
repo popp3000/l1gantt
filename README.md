@@ -16,14 +16,18 @@ A clean, lightweight and ready-to-use Gantt chart template in Excel for your pro
 * **Software:** Microsoft Excel (recommended). 
 * *Note on Google Sheets / LibreOffice:* While you can import the file, complex conditional formatting rules might shift or require minor adjustments.
 
-## Step-by-Step Guide
+## Usage
 
 1. **Download the File:** Click the green **Code** button at the top right and select **Download ZIP**, or download the `.xlsx` file directly from this repository.
 2. **Set Up Your Project:** Enter your project name and the global start date in the designated header fields.
 3. **Add Your Tasks:** Type in your task names, start dates, and duration (or end dates).
 4. **Update Progress:** Change the completion percentage (`%`) to visually track your progress directly on the timeline.
 
-## Important Note on Formulas
+## Structure
+
+tba: Explanation of structure and used formulas. 
+
+### Important Note on Formulas
 
 To keep the automation working perfectly, please do not overwrite fields that contain formulas (usually marked with a gray background or visible in the Excel formula bar). Only edit the white input cells meant for tasks, dates, and percentages.
 

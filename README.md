@@ -12,7 +12,7 @@ A clean, lightweight, and ready-to-use Gantt chart template in Excel for basic p
 * **100% Macro-Free (No VBA):** Built entirely with standard Excel formulas and conditional formatting. Works seamlessly on most collaboration platforms.
  
 ## Usage
- 
+
 The fields highlighted in blue are editable.
  
 1. Enter the project name, project number, and schedule type in the **Info** sheet.

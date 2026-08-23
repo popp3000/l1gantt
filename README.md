@@ -20,7 +20,7 @@ The fields highlighted in blue are editable.
 3. Create additional rows by copying and pasting existing rows.
  
 ### Column F
- 
+
 This column contains the main scheduling calculation. Example from cell **F11**:
  
 ```excel

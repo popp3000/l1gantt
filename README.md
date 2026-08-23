@@ -2,7 +2,7 @@
 
 A clean, lightweight and ready-to-use Gantt chart template in Excel for your project management needs. If you are looking for a quick visual timeline everybody can handle. 
 
-// Screenshot
+![L2-Schedule Screenshot](L2-Schedule-Screenshot.png)
 
 ## Key Features
 

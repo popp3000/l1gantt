@@ -27,6 +27,19 @@ A clean, lightweight and ready-to-use Gantt chart template in Excel for your pro
 
 tba: Explanation of structure and used formulas. 
 
+### Info Sheet
+Input project name and number. Hints.
+Tooltips: …
+
+Work packages: Name Work packages
+Duration: Duration in months
+Dep.: Dependencies FS and SS + formula
+Start lag: months
+Project start: defines schedule start and timeline
+Current date: red line
+Horizontal lines: defined by formula…
+Gantt chart formula
+
 ### Important Note on Formulas
 
 To keep the automation working perfectly, please do not overwrite fields that contain formulas (usually marked with a gray background or visible in the Excel formula bar). Only edit the white input cells meant for tasks, dates, and percentages.

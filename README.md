@@ -26,15 +26,15 @@ This column contains the main scheduling calculation. Example from cell **F11**:
 ```excel
 =IF(D11="","",IF(D11="SS",F10,DATE(YEAR(G10),MONTH(G10)+1+E11,1)))
 ```
- 
+
 The formula calculates the start date of a task based on its dependency type and start lag.
- 
+
 ### Dependencies
 
 - If no dependency is specified, the Gantt chart remains empty.
 - If the dependency is **SS (Start-to-Start)**, the task starts on the same date as its predecessor.
 - If the dependency is **FS (Finish-to-Start)**, the task starts on the first day of the month following the predecessor's finish date, adjusted by the specified lag in months.
- 
+
 ## Additional Information
 
 - The smallest time unit displayed in the Gantt chart is **one month**.
